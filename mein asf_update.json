@@ -1,0 +1,20 @@
+{
+  "current_affairs": [
+    {
+      "entry_date": "2026-12-02",
+      "category": "Current Affairs",
+      "topic_tag": "National",
+      "title": "Test khabar",
+      "summary_en": "This is a test update.",
+      "summary_ur": "یہ ایک ٹیسٹ اپ ڈیٹ ہے۔"
+    }
+  ],
+  "syllabus_topics": [
+    {
+      "subject_name": "English",
+      "title": "Test Topic",
+      "description": "Test description",
+      "difficulty": "Medium"
+    }
+  ]
+}
